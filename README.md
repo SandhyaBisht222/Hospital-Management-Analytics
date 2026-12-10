@@ -60,7 +60,7 @@ The `hospital_raw` table is used as a staging table for importing and transformi
 
 ## SQL analysis
 
-The SQL scripts cover. Each query in `03_Business_Analysis.sql` is preceded by a comment explaining its business purpose:
+The SQL scripts answer operational and financial business questions. Each query in `03_Business_Analysis.sql` is preceded by a comment explaining its business purpose:
 
 - Database and table creation with primary and foreign keys
 - Staging and loading distinct patient, department, doctor, appointment, and billing records
